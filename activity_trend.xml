@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1E1E1E"
+    android:padding="20dp">
+
+    <!-- TITLE -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MARKET TRENDS"
+        android:textColor="#D4AF37"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+
+    <!-- ONION TREND -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#2C2C2C">
+
+        <TextView
+            android:id="@+id/tvOnionTrend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Onion: ⬆ Increasing"
+            android:textColor="#4CAF50"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:padding="25dp"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- TOMATO TREND -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#2C2C2C">
+
+        <TextView
+            android:id="@+id/tvTomatoTrend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tomato: ⬇ Decreasing"
+            android:textColor="#F44336"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:padding="25dp"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- POTATO TREND -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#2C2C2C">
+
+        <TextView
+            android:id="@+id/tvPotatoTrend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Potato: ➡ Stable"
+            android:textColor="#D4AF37"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:padding="25dp"/>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
+

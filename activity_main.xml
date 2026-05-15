@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1E1E1E"
+    android:padding="20dp">
+
+    <!-- APP TITLE -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SANTE PRICE INDEX"
+        android:textColor="#D4AF37"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"/>
+
+    <!-- SUBTITLE -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Smart Vegetable Market System"
+        android:textColor="#B0B0B0"
+        android:textSize="16sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="30dp"/>
+
+
+    <!-- PRICE WATCH -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#2C2C2C">
+
+        <Button
+            android:id="@+id/btnPriceWatch"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="PRICE WATCH"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#2C2C2C"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- CALCULATOR -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#2C2C2C">
+
+        <Button
+            android:id="@+id/btnCalculator"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="PRICE CALCULATOR"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#2C2C2C"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- PRICE BOARD -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#2C2C2C">
+
+        <Button
+            android:id="@+id/btnPriceBoard"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="CUSTOMER PRICE BOARD"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#2C2C2C"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- TRENDS -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#2C2C2C">
+
+        <Button
+            android:id="@+id/btnTrend"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="MARKET TRENDS"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#2C2C2C"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- ADMIN PANEL -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#D4AF37">
+
+        <Button
+            android:id="@+id/btnAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="ADMIN PANEL"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#D4AF37"/>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
+
+
+
+

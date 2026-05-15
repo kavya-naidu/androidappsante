@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E1E1E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TITLE -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TODAY'S MANDI PRICES"
+            android:textColor="#D4AF37"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"
+            android:layout_gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+
+        <!-- ONION CARD -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2C2C2C">
+
+            <TextView
+                android:id="@+id/tvOnion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Onion: ₹0/kg"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:padding="25dp"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <!-- TOMATO CARD -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2C2C2C">
+
+            <TextView
+                android:id="@+id/tvTomato"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tomato: ₹0/kg"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:padding="25dp"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <!-- POTATO CARD -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2C2C2C">
+
+            <TextView
+                android:id="@+id/tvPotato"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Potato: ₹0/kg"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:padding="25dp"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <!-- CARROT CARD -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2C2C2C">
+
+            <TextView
+                android:id="@+id/tvCarrot"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Carrot: Not Available"
+                android:textColor="#B0B0B0"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:padding="25dp"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <!-- CABBAGE CARD -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2C2C2C">
+
+            <TextView
+                android:id="@+id/tvCabbage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cabbage: Not Available"
+                android:textColor="#B0B0B0"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:padding="25dp"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <!-- BEANS CARD -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2C2C2C">
+
+            <TextView
+                android:id="@+id/tvBeans"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Beans: Not Available"
+                android:textColor="#B0B0B0"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:padding="25dp"/>
+
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>
